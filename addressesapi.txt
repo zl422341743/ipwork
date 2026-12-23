@@ -10,4 +10,4 @@ sg3.745230.xyz#SG3
 sg4.745230.xyz#SG4
 sg5.745230.xyz#SG5
 vless://06475a15-c446-4a3c-ae76-2bf381edf369@zhangliang.745230.xyz:80?encryption=none&security=none&type=ws&path=%2Fbaidu#port80
-hysteria2://SnDI16fFDAmiYb35JTVL4T7dqOev@zhangliang.745230.xyz:34917?sni=zhangliang.745230.xyz&insecure=0#RackNerd-Hy2
+hysteria2://SnDI16fFDAmiYb35JTVL4T7dqOev@zhangliang.745230.xyz:443/?sni=zhangliang.745230.xyz#RackNerd-Hy2
